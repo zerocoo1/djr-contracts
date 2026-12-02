@@ -1,6 +1,6 @@
 [project]
 name = "djr-contracts"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shared API contract for DevJobRadar: Pydantic models and OpenAPI schema, published as a versioned Python package."
 readme = "README.md"
 requires-python = ">=3.12"
